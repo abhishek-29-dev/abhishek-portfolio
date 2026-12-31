@@ -19,15 +19,13 @@ export default function HomeSection() {
       <div style={{ marginTop: 16 }}>
         <span className="green">BCA Graduate</span>
         {" · "}
-        <span className="cyan">Frontend Developer</span>
+        <span className="cyan">Full-Stack Developer</span>
         {" · "}
-        <span className="yellow">React &amp; TypeScript</span>
+        <span className="yellow">MERN &amp; TypeScript</span>
       </div>
 
       <div style={{ marginTop: 18 }} className="dim">
-        I build fast, clean interfaces in React and TypeScript, and I&apos;ve
-        spent a 3-month internship keeping two live WordPress client sites
-        running.
+        I build full-stack web apps with React, Node.js, Express, and MongoDB, and I spent a 3-month internship keeping two live WordPress client sites running.
       </div>
 
       <div style={{ marginTop: 24 }}>
