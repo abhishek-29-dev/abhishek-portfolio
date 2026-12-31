@@ -10,7 +10,7 @@ export const projects: Project[] = [
     links: [
       {
         label: "live demo",
-        href: "https://your-purebloom-live-url.vercel.app",
+        href: "https://pure-bloom.vercel.app/",
         external: true,
       },
       {
