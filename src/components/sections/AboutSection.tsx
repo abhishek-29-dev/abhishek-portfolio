@@ -8,7 +8,7 @@ export default function AboutSection() {
       </div>
 
       <div>
-        <span className="green">role</span> = "Frontend Developer"
+        <span className="green">role</span> = "Full-Stack Developer"
       </div>
 
       <div>
@@ -20,29 +20,28 @@ export default function AboutSection() {
       </div>
 
       <div>
-        <span className="green">focus</span> = "React &amp; TypeScript / Frontend"
+        <span className="green">focus</span> = "MERN Stack &amp; TypeScript"
       </div>
 
       <br />
 
       <div className="dim">
-        Frontend developer who likes building fast, clean interfaces in React
-        and TypeScript. Spent a 3-month internship keeping two live WordPress
-        client sites running, and built and deployed several projects that work
-        with real APIs.
-
+        Full-stack developer building web apps with React, Node.js, Express, and
+        MongoDB—plus TypeScript on the frontend. Spent a 3-month internship
+        keeping two live WordPress client sites running, and built and deployed
+        several projects working with REST APIs and real databases.
         <br />
         <br />
-
-        Looking for a frontend or React role where I can keep learning and ship
-        things people actually use. See <span className="cyan">projects</span>{" "}
-        for links.
+        Looking for a full-stack MERN or React role where I can keep learning
+        and ship things people actually use. See{" "}
+        <span className="cyan">projects</span> for links.
       </div>
 
       <br />
 
       <div>
-        <span className="cyan">currently</span> = "open to full-time frontend opportunities"
+        <span className="cyan">currently</span> = "open to full-time full-stack
+        or MERN Stack opportunities"
       </div>
     </>
   );
