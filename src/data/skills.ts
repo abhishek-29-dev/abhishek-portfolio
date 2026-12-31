@@ -16,6 +16,10 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
+    name: "backend/",
+    items: ["Node.js", "Express.js", "MongoDB", "REST APIs", "JWT Auth"],
+  },
+  {
     name: "concepts/",
     items: [
       "Component-Based Architecture",
@@ -37,6 +41,14 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     name: "tools/",
-    items: ["Git", "GitHub", "GitHub Pages", "Vite", "Vercel", "VS Code"],
+    items: [
+      "Git",
+      "GitHub",
+      "GitHub Pages",
+      "Vite",
+      "Vercel",
+      "Render",
+      "VS Code",
+    ],
   },
 ];

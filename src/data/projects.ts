@@ -5,12 +5,12 @@ export const projects: Project[] = [
     id: "01",
     name: "expense-tracker/",
     description:
-      "Fully typed expense tracker — its own Expense and Category interfaces, no use of any. Spending charts by category with Recharts, date-range and category filters, and a running total.",
-    tags: ["React", "TypeScript", "Recharts", "Tailwind CSS"],
+      "Full-stack MERN expense tracker with JWT authentication, REST APIs, and persistent MongoDB storage. Track budgets across currencies, view spending breakdowns, and sync expenses across devices. Frontend deployed on Vercel, backend API hosted on Render.",
+    tags: ["React", "Vite", "Node.js", "Express", "MongoDB", "JWT"],
     links: [
       {
         label: "live demo",
-        href: "https://expense-tracker-eta-two-93.vercel.app",
+        href: "https://expense-tracker-abhi-64da.vercel.app",
         external: true,
       },
       {
